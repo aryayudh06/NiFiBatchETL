@@ -1,0 +1,4 @@
+2025-09-16 07:43:00,676 INFO [main] o.a.n.a.single.user.SingleUserAuthorizer Initializing Authorizer
+2025-09-16 07:43:01,035 INFO [main] o.a.n.a.single.user.SingleUserAuthorizer Configuring Authorizer
+2025-09-16 07:43:19,233 INFO [main] o.a.n.w.s.c.KeyPairGeneratorConfiguration Configured Key Pair Algorithm [Ed25519] for JSON Web Signatures
+2025-09-16 07:52:23,079 INFO [ShutdownCommand] o.a.n.a.single.user.SingleUserAuthorizer Destroying Authorizer

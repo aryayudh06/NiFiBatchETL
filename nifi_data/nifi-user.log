@@ -1,0 +1,22 @@
+2025-09-16 07:52:53,588 INFO [main] o.a.n.a.single.user.SingleUserAuthorizer Initializing Authorizer
+2025-09-16 07:52:53,975 INFO [main] o.a.n.a.single.user.SingleUserAuthorizer Configuring Authorizer
+2025-09-16 07:53:06,984 INFO [main] o.a.n.w.s.c.KeyPairGeneratorConfiguration Configured Key Pair Algorithm [Ed25519] for JSON Web Signatures
+2025-09-16 07:55:57,776 INFO [ShutdownCommand] o.a.n.a.single.user.SingleUserAuthorizer Destroying Authorizer
+2025-09-16 07:58:29,534 INFO [main] o.a.n.a.single.user.SingleUserAuthorizer Initializing Authorizer
+2025-09-16 07:58:29,552 INFO [main] o.a.n.a.FileUserGroupProvider Creating new users file at /opt/nifi/nifi-current/./conf/users.xml
+2025-09-16 07:58:29,571 INFO [main] o.a.n.a.FileAccessPolicyProvider Creating new authorizations file at /opt/nifi/nifi-current/./conf/authorizations.xml
+2025-09-16 07:58:29,579 INFO [main] o.a.n.a.single.user.SingleUserAuthorizer Configuring Authorizer
+2025-09-16 07:58:34,738 INFO [main] o.a.n.w.s.c.KeyPairGeneratorConfiguration Configured Key Pair Algorithm [Ed25519] for JSON Web Signatures
+2025-09-16 07:59:21,127 INFO [ShutdownCommand] o.a.n.a.single.user.SingleUserAuthorizer Destroying Authorizer
+2025-09-16 08:03:19,321 INFO [main] o.a.n.a.single.user.SingleUserAuthorizer Initializing Authorizer
+2025-09-16 08:03:19,328 INFO [main] o.a.n.a.FileUserGroupProvider Creating new users file at /opt/nifi/nifi-current/./conf/users.xml
+2025-09-16 08:03:19,351 INFO [main] o.a.n.a.FileAccessPolicyProvider Creating new authorizations file at /opt/nifi/nifi-current/./conf/authorizations.xml
+2025-09-16 08:03:19,359 INFO [main] o.a.n.a.single.user.SingleUserAuthorizer Configuring Authorizer
+2025-09-16 08:03:23,902 INFO [main] o.a.n.w.s.c.KeyPairGeneratorConfiguration Configured Key Pair Algorithm [Ed25519] for JSON Web Signatures
+2025-09-16 08:08:22,150 INFO [ShutdownCommand] o.a.n.a.single.user.SingleUserAuthorizer Destroying Authorizer
+2025-09-16 08:08:49,770 INFO [main] o.a.n.a.single.user.SingleUserAuthorizer Initializing Authorizer
+2025-09-16 08:08:49,777 INFO [main] o.a.n.a.FileUserGroupProvider Creating new users file at /opt/nifi/nifi-current/./conf/users.xml
+2025-09-16 08:08:49,794 INFO [main] o.a.n.a.FileAccessPolicyProvider Creating new authorizations file at /opt/nifi/nifi-current/./conf/authorizations.xml
+2025-09-16 08:08:49,801 INFO [main] o.a.n.a.single.user.SingleUserAuthorizer Configuring Authorizer
+2025-09-16 08:08:54,069 INFO [main] o.a.n.w.s.c.KeyPairGeneratorConfiguration Configured Key Pair Algorithm [Ed25519] for JSON Web Signatures
+2025-09-16 08:13:15,359 INFO [ShutdownCommand] o.a.n.a.single.user.SingleUserAuthorizer Destroying Authorizer

@@ -1,0 +1,17 @@
+2025-09-16 07:55:57,670 INFO [main] org.apache.nifi.bootstrap.Command Application Process [45] termination requested
+2025-09-16 07:55:58,309 INFO [main] org.apache.nifi.bootstrap.Command Application Process [45] termination completed
+2025-09-16 07:58:15,554 WARN [main] o.a.n.b.c.GetRunCommandBootstrapCommand Invalid host [] configured for [nifi.web.proxy.host] in nifi.properties
+2025-09-16 07:58:15,751 INFO [main] o.a.n.b.c.GetRunCommandBootstrapCommand Generated Self-Signed Certificate Expiration: 2025-11-15
+2025-09-16 07:58:15,753 INFO [main] o.a.n.b.c.GetRunCommandBootstrapCommand Generated Self-Signed Certificate SHA-256: FF9704E31BCA2B6A787B31B6A0C5528505DD77896395C2FAF000C8771DEFC3F6
+2025-09-16 07:59:21,021 INFO [main] org.apache.nifi.bootstrap.Command Application Process [45] termination requested
+2025-09-16 07:59:21,669 INFO [main] org.apache.nifi.bootstrap.Command Application Process [45] termination completed
+2025-09-16 08:03:05,804 WARN [main] o.a.n.b.c.GetRunCommandBootstrapCommand Invalid host [] configured for [nifi.web.proxy.host] in nifi.properties
+2025-09-16 08:03:06,050 INFO [main] o.a.n.b.c.GetRunCommandBootstrapCommand Generated Self-Signed Certificate Expiration: 2025-11-15
+2025-09-16 08:03:06,051 INFO [main] o.a.n.b.c.GetRunCommandBootstrapCommand Generated Self-Signed Certificate SHA-256: A85D863FBCAB34728ECAA78B9104E171DB817E2BE01E93E8443814313A1466AB
+2025-09-16 08:08:22,063 INFO [main] org.apache.nifi.bootstrap.Command Application Process [45] termination requested
+2025-09-16 08:08:22,703 INFO [main] org.apache.nifi.bootstrap.Command Application Process [45] termination completed
+2025-09-16 08:08:36,349 WARN [main] o.a.n.b.c.GetRunCommandBootstrapCommand Invalid host [] configured for [nifi.web.proxy.host] in nifi.properties
+2025-09-16 08:08:36,555 INFO [main] o.a.n.b.c.GetRunCommandBootstrapCommand Generated Self-Signed Certificate Expiration: 2025-11-15
+2025-09-16 08:08:36,556 INFO [main] o.a.n.b.c.GetRunCommandBootstrapCommand Generated Self-Signed Certificate SHA-256: 45B83C9CDB42C5C5665898649C6B290CCFCA63370F684680DEEB9C9D30E91E3E
+2025-09-16 08:13:15,251 INFO [main] org.apache.nifi.bootstrap.Command Application Process [45] termination requested
+2025-09-16 08:13:15,890 INFO [main] org.apache.nifi.bootstrap.Command Application Process [45] termination completed

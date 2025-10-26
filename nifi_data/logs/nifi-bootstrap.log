@@ -1,0 +1,2 @@
+2025-09-16 07:52:22,985 INFO [main] org.apache.nifi.bootstrap.Command Application Process [45] termination requested
+2025-09-16 07:52:23,623 INFO [main] org.apache.nifi.bootstrap.Command Application Process [45] termination completed
